@@ -2,7 +2,8 @@ import { Nav } from "@/components/nav";
 import { Clock } from "@/components/clock";
 import { Reveal, SplitWords } from "@/components/reveal";
 import { ProjectVisual } from "@/components/project-visual";
-import { experience, marquee, profile, projects, skills, stats } from "@/lib/data";
+import { Skills } from "@/components/skills";
+import { experience, marquee, profile, projects, stats } from "@/lib/data";
 
 function Arrow({ className = "" }: { className?: string }) {
   return (
@@ -294,35 +295,23 @@ function Experience() {
   );
 }
 
-function Skills() {
+function SkillsSection() {
   return (
     <section id="skills" className="border-t border-line px-5 py-24 md:px-10 md:py-32">
-      <SectionLabel index="04">Toolkit</SectionLabel>
-      <Reveal>
-        <h2 className="max-w-4xl text-5xl font-medium tracking-[-0.045em] md:text-7xl">
-          The stack I <span className="font-serif font-normal italic text-lime">ship</span> with
-        </h2>
-      </Reveal>
-      <div className="mt-16 grid gap-4 md:grid-cols-3">
-        {skills.map((g, i) => (
-          <Reveal key={g.group} delay={i * 0.08} className="rounded-3xl border border-line bg-ink-2 p-8 md:p-10">
-            <div className="flex items-baseline justify-between">
-              <h3 className="text-xl font-medium">{g.group}</h3>
-              <span className="font-mono text-xs text-fog">{String(g.items.length).padStart(2, "0")}</span>
-            </div>
-            <ul className="mt-8 flex flex-wrap gap-2">
-              {g.items.map((s) => (
-                <li
-                  key={s}
-                  className="cursor-default rounded-full border border-line px-4 py-2 text-sm text-paper/85 transition hover:border-lime hover:bg-lime hover:text-ink"
-                >
-                  {s}
-                </li>
-              ))}
-            </ul>
+      <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div>
+          <SectionLabel index="04">Toolkit</SectionLabel>
+          <Reveal>
+            <h2 className="max-w-4xl text-5xl font-medium tracking-[-0.045em] md:text-7xl">
+              The stack I <span className="font-serif font-normal italic text-lime">ship</span> with
+            </h2>
           </Reveal>
-        ))}
+        </div>
+        <p className="max-w-sm text-fog">
+          Frontend-first, full-stack capable — from pixel-perfect interfaces to the Laravel APIs behind them.
+        </p>
       </div>
+      <Skills />
     </section>
   );
 }
@@ -399,7 +388,7 @@ export default function Home() {
         <About />
         <Work />
         <Experience />
-        <Skills />
+        <SkillsSection />
         <Contact />
       </main>
     </>

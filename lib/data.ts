@@ -144,32 +144,41 @@ export const projects: Project[] = [
   },
 ];
 
-export const skills = [
-  {
-    group: "Frontend",
-    items: [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Next.js",
-      "Vue.js",
-      "Nuxt.js",
-      "Tailwind CSS",
-      "Shadcn UI",
-      "Pinia",
-      "RTK Query",
-      "React Hook Form",
-      "SCSS / BEM",
-    ],
-  },
-  {
-    group: "Backend",
-    items: ["PHP", "Laravel", "REST API", "PostgreSQL", "Docker", "WebSocket"],
-  },
-  {
-    group: "Platforms & tools",
-    items: ["Google Analytics 4", "Android TV", "Samsung Tizen", "Git"],
-  },
+export type SkillGroup = "Frontend" | "Backend" | "Platforms";
+
+export type Skill = {
+  name: string;
+  icon: string;
+  group: SkillGroup;
+  note?: string;
+};
+
+export const coreSkills: Skill[] = [
+  { name: "React", icon: "react", group: "Frontend", note: "DGSTAY & HRtail admin panels" },
+  { name: "Next.js", icon: "nextjs", group: "Frontend", note: "SEO-ready, server-rendered sites" },
+  { name: "TypeScript", icon: "typescript", group: "Frontend", note: "Every production project" },
+  { name: "Vue.js", icon: "vue", group: "Frontend", note: "Quvna, Navbatda, Realsoft" },
+  { name: "Laravel", icon: "laravel", group: "Backend", note: "REST APIs & GA4 Data API" },
+];
+
+export const skills: Skill[] = [
+  { name: "JavaScript", icon: "javascript", group: "Frontend" },
+  { name: "Nuxt.js", icon: "nuxt", group: "Frontend" },
+  { name: "Tailwind CSS", icon: "tailwind", group: "Frontend" },
+  { name: "Shadcn UI", icon: "shadcn", group: "Frontend" },
+  { name: "Pinia", icon: "pinia", group: "Frontend" },
+  { name: "RTK Query", icon: "redux", group: "Frontend" },
+  { name: "React Hook Form", icon: "rhf", group: "Frontend" },
+  { name: "SCSS / BEM", icon: "sass", group: "Frontend" },
+  { name: "PHP", icon: "php", group: "Backend" },
+  { name: "PostgreSQL", icon: "postgresql", group: "Backend" },
+  { name: "Docker", icon: "docker", group: "Backend" },
+  { name: "REST API", icon: "api", group: "Backend" },
+  { name: "WebSocket", icon: "websocket", group: "Backend" },
+  { name: "Google Analytics 4", icon: "ga", group: "Platforms" },
+  { name: "Android TV", icon: "android", group: "Platforms" },
+  { name: "Samsung Tizen", icon: "samsung", group: "Platforms" },
+  { name: "Git", icon: "git", group: "Platforms" },
 ];
 
 export const marquee = [

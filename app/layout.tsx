@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
-import { profile, projects, skills } from "@/lib/data";
+import { coreSkills, profile, projects, skills } from "@/lib/data";
 import "./globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
@@ -86,7 +86,7 @@ const jsonLd = {
         "@type": "CollegeOrUniversity",
         name: "Namangan Engineering-Construction Institute",
       },
-      knowsAbout: skills.flatMap((s) => s.items),
+      knowsAbout: [...coreSkills, ...skills].map((s) => s.name),
       knowsLanguage: ["uz", "en"],
       sameAs: profile.socials.map((s) => s.href),
     },
