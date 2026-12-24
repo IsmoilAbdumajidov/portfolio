@@ -12,7 +12,7 @@ export const profile = {
     "Full-stack engineer with 2+ years of commercial experience building admin platforms, analytics dashboards and real-time products for clients across Europe, Russia and Uzbekistan.",
   socials: [
     { label: "GitHub", href: "https://github.com/IsmoilAbdumajidov" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/abdumajidov-ismoil/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/ismoil-abdumajidov/" },
     { label: "Telegram", href: "https://t.me/Abdumajidov_Ismoil" },
   ],
 };
