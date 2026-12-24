@@ -162,7 +162,7 @@ function About() {
 
         <Reveal className="col-span-2 rounded-3xl border border-line bg-ink-2 p-6 md:col-span-6 md:p-10">
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-fog">Education</p>
-          <p className="mt-5 text-xl font-medium tracking-tight md:mt-6 md:text-2xl">BS in Software Engineering</p>
+          <p className="mt-5 text-xl font-medium tracking-tight md:mt-6 md:text-2xl">BS in Information Systems &amp; Technologies</p>
           <p className="mt-2 text-fog">Namangan Engineering-Construction Institute · 2020 — 2024</p>
         </Reveal>
         <Reveal delay={0.1} className="col-span-2 rounded-3xl border border-line bg-ink-2 p-6 md:col-span-6 md:p-10">
@@ -171,7 +171,7 @@ function About() {
             <span className="rounded-full border border-line px-4 py-2 text-sm md:text-base">Uzbek — Native</span>
             <span className="rounded-full border border-line px-4 py-2 text-sm md:text-base">English — B1/B2</span>
           </div>
-          <p className="mt-6 text-sm text-fog">Based in {profile.location}, working remotely with teams worldwide.</p>
+          <p className="mt-6 text-sm text-fog">Based in {profile.location}, building products for clients in Europe and Russia.</p>
         </Reveal>
       </div>
     </section>

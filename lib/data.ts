@@ -21,7 +21,7 @@ export const stats = [
   { value: "2+", label: "Years of commercial experience" },
   { value: "4", label: "Production products shipped" },
   { value: "3", label: "Markets — EU, RU, UZ" },
-  { value: "3.83", label: "GPA, BS in Software Engineering" },
+  { value: "3.83", label: "GPA, BS in Information Systems & Technologies" },
 ];
 
 export type Job = {
@@ -37,7 +37,7 @@ export const experience: Job[] = [
   {
     role: "Full-Stack Developer",
     company: "DGSTAY & 2ROOMZ",
-    place: "Europe · Russia",
+    place: "Namangan, UZ · On-site",
     period: "Mar 2025 — Present",
     points: [
       "Main developer of the hotel guest-service admin panel for DGSTAY and 2ROOMZ.",
@@ -52,7 +52,7 @@ export const experience: Job[] = [
     role: "Frontend Engineer",
     company: "Namangan Engineering-Construction Institute",
     place: "Namangan, UZ",
-    period: "Nov 2024 — Feb 2025",
+    period: "Nov 2024 — Mar 2025",
     points: [
       "Developed internal web projects for the institute and integrated them with the HEMIS API.",
     ],
